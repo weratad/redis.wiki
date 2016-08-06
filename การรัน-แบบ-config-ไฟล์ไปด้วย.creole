@@ -6,5 +6,8 @@ sudo redis-server    redis.conf   --daemonize yes
 
 sudo redis-server   --daemonize yes
 
+3. ตรวจสอบ
+sudo netstat -plunt | grep -i redis
+
 https://www.digitalocean.com/community/tutorials/how-to-secure-your-redis-installation-on-ubuntu-14-04
 
