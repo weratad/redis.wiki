@@ -1,0 +1,10 @@
+1. ใช้คำสั่ง 
+
+sudo redis-server    redis.conf   --daemonize yes
+
+2. รัน อีกครั้ง 
+
+sudo redis-server   --daemonize yes
+
+https://www.digitalocean.com/community/tutorials/how-to-secure-your-redis-installation-on-ubuntu-14-04
+
